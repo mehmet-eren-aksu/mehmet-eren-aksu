@@ -11,7 +11,7 @@ I study **Industrial Engineering and Computer Engineering** (double major) at **
 **[What do Turkish puzzle players praise and complain about?](https://github.com/mehmet-eren-aksu/turkish-game-review-absa)** · [live dashboard](https://mehmet-eren-aksu.github.io/turkish-game-review-absa/)
 Topic-level sentiment for 39,364 Turkish Google Play reviews of 7 puzzle games. Claude labelled 2,626 reviews as a teacher, and a BERTurk student learned from them (Python, PyTorch, Hugging Face).
 I hand-labelled 240 reviews to check both: agreement (micro-F1) was 0.73 for the teacher and 0.66 for the student. A random 533-review audit showed where the student miscounts.
-Main finding: the student stays within 0.07 F1 of its teacher, but miscounts topics that appeared after its training data, such as a recent chat shutdown.
+Main finding: on a random sample of recent reviews the student over-counts complaints (technical 1.57×), because its thresholds were tuned on star-balanced data.
 
 **[Türkiye Early-Stage Funding Map](https://github.com/mehmet-eren-aksu/tr-dealflow)** · [live map](https://mehmet-eren-aksu.github.io/tr-dealflow/)
 An LLM pipeline that turns Turkish startup news into a structured deal database: 349 deals and 977 investor–deal pairs (Python, SQLite, Ollama / Claude).
